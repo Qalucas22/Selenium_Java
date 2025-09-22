@@ -49,6 +49,9 @@ public class ControleDeProdutoPO extends BasePO{
     @FindBy(linkText = "Controle de produtos")
     public WebElement logoControleDeProduto;
 
+    @FindBy(xpath=  "(//button[contains(@class, 'close')]) [1]")
+    public WebElement btnClose;
+
 
     public void CadastrarProdutoo(String codigo, String nome, Integer quantidade, Double valor, String data){
         escrever(inputCodigo, codigo);

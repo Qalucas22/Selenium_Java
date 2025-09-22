@@ -112,4 +112,11 @@ public class ControleDeProdutosTest extends BaseTeste{
         Assert.assertEquals("Controle de Produtos", driver.getTitle());
     }
 
+    @Test
+    public void TC005_ValidarFecharModalDeCadastro(){
+        controleDeProdutoOaPage.btnCriar.click();
+        controleDeProdutoOaPage.btnCriar.click();
+        controleDeProdutoOaPage.btnClose.click();
+    }
+
 }
